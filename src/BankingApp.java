@@ -63,7 +63,7 @@ public class BankingApp {
         BankAccount a = searchByUsername(username);
         if (a == null) { System.out.println("Account not found."); return; }
         a.balance += amount;
-        transactionHistory.push("Deposit " + amount + " to " + username); // ← TASK 3: add this line when you reach Task 3
+        transactionHistory.push("Deposit " + amount + " to " + username); 
         System.out.println("New balance: " + a.balance);
     }
 
@@ -72,7 +72,7 @@ public class BankingApp {
         if (a == null) { System.out.println("Account not found."); return; }
         if (a.balance < amount) { System.out.println("Insufficient funds."); return; }
         a.balance -= amount;
-        transactionHistory.push("Withdraw " + amount + " from " + username); // ← TASK 3: add this line when you reach Task 3
+        transactionHistory.push("Withdraw " + amount + " from " + username); 
         System.out.println("New balance: " + a.balance);
     }
 
